@@ -46,3 +46,4 @@ ATTGCGGATTCGAGGGGGTTTTAGGGCTAG
 
 * [Esling _et al._ 2015](https://academic.oup.com/nar/article-lookup/doi/10.1093/nar/gkv107)
 * Formula in [Supplementay data](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/nar/43/5/10.1093_nar_gkv107/1/gkv107_Supplementary_Data.zip?Expires=1503414493&Signature=LUZ3ydiM0jRgWYx3i2kzS-TsbmwJaA6j6NGOevQRW5siNCMegoyhlp6WUj2yykbMP9JZRGE-EMrNsT-XAdejZydc1RYme1RGHt0Dm1qv5tCH2g1cn4W~NSSQ1EEwdT1-xSIe5~Vf78GZQ8geYziFv~WLyjq~Hkd1Drp6~3OeEnxuDY-Am65o0Lu8vFyp~EiaCKj3bYq6ALGCxLV8y0oCj~2BqUITYOUFwLI9D3aWT6MC3KxXUjFJqgB-6vlDKqChMaqE3WI5Wlw6fn9lAMi~BeW8PzUKjSfVWhWUrCT~53D2~eGWeXdSVpDik4XUq0g0qZWPaYge4Cp1E7OROO8CtA__&Key-Pair-Id=APKAIUCZBIA4LVPAVW3Q)
+
