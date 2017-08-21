@@ -32,10 +32,10 @@ ATTGCGGATTCGAGGGGGTTTTAGGGCTAG
 * Mistag-filtered fasta file: Same format and header information as the input fasta file, but only for the sequences associated with tagged primers combinations corresponding to expected samples of the design file.
 
 * Statistics file: Report file containing descriptive statistics about the filtering process. This file is a text file containing several sections:
-- _"#"-commented header_ lines: inputs/outputs and filtering run info.
-- "_Design_": design summaries including saturation level (% of employed combinations) and matrix representation for summarizing the mutliplexing design an the 
-- "_# Filtering_": filtering results about sequences in expected samples (i.e. referred in the design file)
-- "_# Non-critical mistags / Unexpected samples_": filtering results about sequences in unexpected samples (i.e. not referred in the design file)
+	- _"#"-commented header_ lines: inputs/outputs and filtering run info.
+	- "_Design_": design summaries including saturation level (% of employed combinations) and matrix representation for summarizing the mutliplexing design an the 
+	- "_# Filtering_": filtering results about sequences in expected samples (i.e. referred in the design file)
+	- "_# Non-critical mistags / Unexpected samples_": filtering results about sequences in unexpected samples (i.e. not referred in the design file)
 
 #### Options
 
