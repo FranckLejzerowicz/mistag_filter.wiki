@@ -2,7 +2,7 @@
 
 ## The mistag filter module
 
-This module allows you to discard demultiplexed sequences representing cross-contaminations due to the mistagging phenomenon (see [this article]() and this [wiki](https://github.com/FranckLejzerowicz/mistag_filter/wiki/Mistagging)). It is necessary that the
+This module allows you to discard demultiplexed sequences representing cross-contaminations due to the mistagging phenomenon (see [this wiki](https://github.com/FranckLejzerowicz/mistag_filter/wiki/Mistagging)). It is necessary that:
 * sequences were multiplexed using both forward _and_ reverse tagged primers \<n-nt long tag sequence\> + \<amplification primer sequence\> prior to the library preparation step,
 * dereplicated sequenced reads found with primer combination not corresponding to an expected sample are counted and present in the input fasta file.
 
